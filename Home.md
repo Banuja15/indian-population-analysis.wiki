@@ -6,7 +6,8 @@ This repository presents a detailed analytical exploration of India's population
 Project Structure
 The main components of this project include:
 
->Indian_Population_Analysis.xlsx – The primary dataset used for analysis, containing:
+Indian_Population_Analysis.xlsx – The primary dataset used for analysis, containing:
+
 >Population data across different states and years
 >Gender-wise distribution
 >Urban vs. rural population splits
@@ -32,7 +33,9 @@ Sample Insights
 
 How to Contribute
 >Clone the repo
+
 >Open the Excel file or start a new analysis notebook
+
 >Submit issues or pull requests with your findings
 
 References
